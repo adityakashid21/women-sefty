@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme palette -->
+    <color name="background_color">#FF0F141A</color>
+    <color name="primary_text">#FFE6EEF3</color>
+    <color name="secondary_text">#FF9AA9B5</color>
+    <color name="sos_red">#FFFF5C5C</color>
+    <color name="safety_blue">#FF62B2FF</color>
+    <color name="feature_button_bg">#FF1A242E</color>
+    <color name="circle_bg">#FF15202B</color>
+
+    <!-- Additional semantic colors for premium theming (night) -->
+    <color name="surface">#FF111820</color>
+    <color name="on_surface">#FFE6EEF3</color>
+    <color name="outline">#33FFFFFF</color>
+    <color name="gradient_start">#FF141C25</color>
+    <color name="gradient_end">#FF10161D</color>
+    <color name="primary_dark">#FF3A9AE6</color>
+    <color name="status_bar_dark">#FF0B1016</color>
+</resources>

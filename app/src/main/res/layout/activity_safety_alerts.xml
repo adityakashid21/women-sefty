@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_color"
+    android:padding="16dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <ImageButton
+            android:id="@+id/backButton"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/circle_background"
+            android:src="@drawable/ic_arrow_back"
+            android:tint="@color/safety_blue"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Safety Alerts"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_text"
+            android:gravity="center" />
+
+        <View
+            android:layout_width="40dp"
+            android:layout_height="40dp" />
+    </LinearLayout>
+
+    <!-- Quick Actions -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/callPoliceButton"
+            style="@style/Widget.WomenSafety.PrimaryCTA"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="Call Police (100)"
+            android:drawableStart="@drawable/ic_phone_hang_up"
+            android:drawablePadding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/openMapsButton"
+            style="@style/Widget.WomenSafety.FeatureButton"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="Nearby Police Stations"
+            android:drawableStart="@drawable/ic_location"
+            android:drawablePadding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/quickTipsButton"
+            style="@style/Widget.WomenSafety.FeatureButton"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="View Safety Tips"
+            android:drawableStart="@drawable/ic_tips"
+            android:drawablePadding="12dp" />
+    </LinearLayout>
+
+</LinearLayout>

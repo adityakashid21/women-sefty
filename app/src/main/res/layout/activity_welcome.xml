@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/welcome_background"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <!-- App Logo and Title -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginTop="60dp"
+        android:layout_marginBottom="60dp">
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+            android:src="@drawable/ic_safety_shield"
+            android:background="@drawable/welcome_circle_background"
+            android:padding="24dp"
+            android:layout_marginBottom="32dp" />
+
+    <TextView
+            android:id="@+id/welcomeTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+            android:text="Women Safety"
+        android:textSize="36sp"
+        android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginBottom="16dp" />
+
+    <TextView
+            android:id="@+id/welcomeSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+            android:text="Your Safety is Our Priority"
+        android:textSize="18sp"
+            android:textColor="@color/white"
+            android:alpha="0.9"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stay safe and connected with emergency features at your fingertips"
+            android:textSize="14sp"
+            android:textColor="@color/white"
+        android:alpha="0.8"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp" />
+
+    </LinearLayout>
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="60dp"
+        android:layout_marginBottom="40dp">
+
+        <Button
+            android:id="@+id/getStartedButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Get Started"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/primary_button_background"
+        android:layout_marginBottom="16dp"
+            android:elevation="8dp" />
+
+    <Button
+            android:id="@+id/learnMoreButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Learn More"
+        android:textSize="16sp"
+            android:textColor="@color/safety_blue"
+            android:background="@drawable/secondary_button_background"
+            android:elevation="4dp" />
+
+    </LinearLayout>
+
+</LinearLayout> 

@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Utuproject" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Premium color roles -->
+        <item name="colorPrimary">@color/safety_blue</item>
+        <item name="colorSecondary">@color/sos_red</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+
+        <!-- System bars (light mode). Night overrides in values-night/themes.xml -->
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.Utuproject" parent="Base.Theme.Utuproject" />
+</resources>
